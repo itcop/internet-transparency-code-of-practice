@@ -8,13 +8,13 @@ lawful_basis: consent
 
 ITCoP Badge notice
 Before you sign up, here is what this collection involves.
-Controller: Global Privacy Rights, a Canadian federal not-for-profit corporation based in Québec, Canada, which holds this signup for the ITCoP campaign until TCIEG UK is incorporated. TCIEG UK is then intended to become the controller, and you will be told before that happens. Its Controller Identification Record is at globalprivacyrights.org/.well-known/transparency/cir.json.
-Authority: Global Privacy Rights is established in Québec, Canada; the Commission d'accès à l'information du Québec is its authority. If you are in the UK, the EU or the EEA, the UK GDPR or the EU GDPR applies (Article 3(2)) and you can complain to your data protection authority. An Article 27 representative is not yet appointed.
+Controller: Global Privacy Rights, a Canadian federal not-for-profit corporation based in Ontario, Canada, which holds this signup for the ITCoP campaign until TCIEG UK is incorporated. TCIEG UK is then intended to become the controller, and you will be told before that happens. Its Controller Identification Record is at globalprivacyrights.org/.well-known/transparency/cir.json.
+Authority: Global Privacy Rights is established in Ontario, Canada; the Office of the Privacy Commissioner of Canada is its authority, under PIPEDA where it applies. If you are in the UK, the EU or the EEA, the UK GDPR or the EU GDPR applies (Article 3(2)) and you can complain to your data protection authority. An Article 27 representative is not yet appointed.
 What is collected: only the email address you enter.
 Purpose: badge signup and support for the ITCoP 2028 campaign for a Digital Transparency Charter.
 If you turn on campaign updates: your email is also used to send you ITCoP campaign updates, until you unsubscribe.
 Lawful basis: your consent, given by submitting this form.
-Where it is stored: a server in the European Union (Helsinki, Finland).
+Where it is stored: a server in Canada (Montreal, Québec). Signups made before 22 November 2026 were moved there from a server in Helsinki, Finland.
 Your rights: you can withdraw consent or ask to remove your entry at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.
 Notice receipt: a receipt is issued to you on signup.
 
@@ -24,20 +24,20 @@ Controller: Global Privacy Rights, for the ITCoP campaign, until TCIEG UK is inc
 What is collected: organisation name, country, organisation website, privacy contact, and an online access point URL if you have one.
 Purpose: to activate the transparency signal and add it to your badge.
 Validation: the organisation's valid legal status is checked against a public registry when the backend is live.
-Where it is stored: a server in the European Union (Helsinki, Finland).
+Where it is stored: a server in Canada (Montreal, Québec). Signups made before 22 November 2026 were moved there from a server in Helsinki, Finland.
 Your rights: you can withdraw or ask to remove this organisation record at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.
 
 == Français ==
 
 Avis du badge ITCoP
 Avant votre inscription, voici en quoi consiste cette collecte.
-Responsable du traitement : Global Privacy Rights, organisme fédéral canadien sans but lucratif établi au Québec, Canada, qui détient cette inscription pour la campagne ITCoP jusqu'à la constitution de TCIEG UK. TCIEG UK doit alors devenir responsable du traitement, et vous en serez informé avant ce changement. Sa fiche d'identification du responsable est à globalprivacyrights.org/.well-known/transparency/cir.json.
-Autorité : Global Privacy Rights est établi au Québec, Canada ; la Commission d'accès à l'information du Québec est son autorité. Si vous êtes au Royaume-Uni, dans l'UE ou dans l'EEE, le RGPD du Royaume-Uni ou le RGPD de l'UE s'applique (article 3(2)) et vous pouvez porter plainte auprès de votre autorité de protection des données. Aucun représentant au titre de l'article 27 n'est encore désigné.
+Responsable du traitement : Global Privacy Rights, organisme fédéral canadien sans but lucratif établi en Ontario, Canada, qui détient cette inscription pour la campagne ITCoP jusqu'à la constitution de TCIEG UK. TCIEG UK doit alors devenir responsable du traitement, et vous en serez informé avant ce changement. Sa fiche d'identification du responsable est à globalprivacyrights.org/.well-known/transparency/cir.json.
+Autorité : Global Privacy Rights est établi en Ontario, Canada ; le Commissariat à la protection de la vie privée du Canada est son autorité, en vertu de la LPRPDE lorsqu'elle s'applique. Si vous êtes au Royaume-Uni, dans l'UE ou dans l'EEE, le RGPD du Royaume-Uni ou le RGPD de l'UE s'applique (article 3(2)) et vous pouvez porter plainte auprès de votre autorité de protection des données. Aucun représentant au titre de l'article 27 n'est encore désigné.
 Ce qui est recueilli : uniquement l'adresse courriel que vous saisissez.
 Finalité : l'inscription au badge et le soutien à la campagne ITCoP 2028 pour une charte de la transparence numérique.
 Si vous activez les nouvelles de la campagne : votre courriel sert aussi à vous envoyer les nouvelles de la campagne ITCoP, jusqu'à votre désabonnement.
 Base légale : votre consentement, donné en soumettant ce formulaire.
-Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).
+Où c'est stocké : un serveur au Canada (Montréal, Québec). Les inscriptions faites avant le 22 novembre 2026 y ont été transférées depuis un serveur à Helsinki, Finlande.
 Vos droits : vous pouvez retirer votre consentement ou demander le retrait de votre inscription à tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.
 Reçu d'avis : un reçu vous est émis à l'inscription.
 
@@ -47,5 +47,5 @@ Responsable du traitement : Global Privacy Rights, pour la campagne ITCoP, jusqu
 Ce qui est recueilli : nom de l'organisation, pays, site Web de l'organisation, contact vie privée et une URL de point d'accès en ligne le cas échéant.
 Finalité : activer le signal de transparence et l'ajouter à votre badge.
 Validation : le statut juridique valide de l'organisation est vérifié auprès d'un registre public lorsque le service est en ligne.
-Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).
+Où c'est stocké : un serveur au Canada (Montréal, Québec). Les inscriptions faites avant le 22 novembre 2026 y ont été transférées depuis un serveur à Helsinki, Finlande.
 Vos droits : vous pouvez retirer cette fiche d'organisation ou en demander le retrait à tout moment, aussi facilement que vous l'avez donnée, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.

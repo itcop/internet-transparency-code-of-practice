@@ -55,7 +55,7 @@ const i18n = {
         title: "Trustparency Notice",
         collected: "What is collected: only what you choose to enter.",
         purpose: "Purpose: to demonstrate public support for the Code.",
-        storage: "Where it goes: a server in the European Union (Helsinki, Finland), held by TCIEG as controller.",
+        storage: "Where it goes: a server in Canada (Montreal, Québec), held by Global Privacy Rights as controller.",
         receipt: "Notice receipt: a receipt is issued when the backend goes live.",
       },
     },
@@ -87,7 +87,7 @@ const i18n = {
         whyLabel: "Why",
         why: "Badge signup and campaign support. Campaign updates only if you turn them on.",
         whereLabel: "Where it is stored",
-        where: "A server in the European Union (Helsinki, Finland)",
+        where: "A server in Canada (Montreal, Québec)",
         withdrawLabel: "Withdraw",
         withdraw: "Any time, as easily as you gave it, with your receipt ID or at info@globalprivacyrights.org",
         readFull: "Read the full notice",
@@ -108,13 +108,13 @@ const i18n = {
       notice: {
         title: "ITCoP Badge notice",
         intro: "Before you sign up, here is what this collection involves.",
-        controller: "Controller: Global Privacy Rights, a Canadian federal not-for-profit corporation based in Québec, Canada, which holds this signup for the ITCoP campaign until TCIEG UK is incorporated. TCIEG UK is then intended to become the controller, and you will be told before that happens. Its Controller Identification Record is at globalprivacyrights.org/.well-known/transparency/cir.json.",
-        authority: "Authority: Global Privacy Rights is established in Québec, Canada; the Commission d'accès à l'information du Québec is its authority. If you are in the UK, the EU or the EEA, the UK GDPR or the EU GDPR applies (Article 3(2)) and you can complain to your data protection authority. An Article 27 representative is not yet appointed.",
+        controller: "Controller: Global Privacy Rights, a Canadian federal not-for-profit corporation based in Ontario, Canada, which holds this signup for the ITCoP campaign until TCIEG UK is incorporated. TCIEG UK is then intended to become the controller, and you will be told before that happens. Its Controller Identification Record is at globalprivacyrights.org/.well-known/transparency/cir.json.",
+        authority: "Authority: Global Privacy Rights is established in Ontario, Canada; the Office of the Privacy Commissioner of Canada is its authority, under PIPEDA where it applies. If you are in the UK, the EU or the EEA, the UK GDPR or the EU GDPR applies (Article 3(2)) and you can complain to your data protection authority. An Article 27 representative is not yet appointed.",
         collected: "What is collected: only the email address you enter.",
         purpose: "Purpose: badge signup and support for the ITCoP 2028 campaign for a Digital Transparency Charter.",
         newsletter: "If you turn on campaign updates: your email is also used to send you ITCoP campaign updates, until you unsubscribe.",
         basis: "Lawful basis: your consent, given by submitting this form.",
-        storage: "Where it is stored: a server in the European Union (Helsinki, Finland).",
+        storage: "Where it is stored: a server in Canada (Montreal, Québec). Signups made before 22 November 2026 were moved there from a server in Helsinki, Finland.",
         rights: "Your rights: you can withdraw consent or ask to remove your entry at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.",
         receipt: "Notice receipt: a receipt is issued to you on signup.",
       },
@@ -166,7 +166,7 @@ const i18n = {
           collected: "What is collected: organisation name, country, organisation website, privacy contact, and an online access point URL if you have one.",
           purpose: "Purpose: to activate the transparency signal and add it to your badge.",
           validation: "Validation: the organisation's valid legal status is checked against a public registry when the backend is live.",
-          storage: "Where it is stored: a server in the European Union (Helsinki, Finland).",
+          storage: "Where it is stored: a server in Canada (Montreal, Québec). Signups made before 22 November 2026 were moved there from a server in Helsinki, Finland.",
           rights: "Your rights: you can withdraw or ask to remove this organisation record at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.",
         },
         form: {
@@ -255,7 +255,7 @@ const i18n = {
         title: "Avis de Trustparency",
         collected: "Ce qui est recueilli : uniquement ce que vous choisissez d'inscrire.",
         purpose: "Finalité : démontrer l'appui du public au Code.",
-        storage: "Destination : un serveur dans l'Union européenne (Helsinki, Finlande), détenu par TCIEG comme responsable du traitement.",
+        storage: "Destination : un serveur au Canada (Montréal, Québec), détenu par Global Privacy Rights comme responsable du traitement.",
         receipt: "Reçu d'avis : un reçu sera émis lorsque le service sera en ligne.",
       },
     },
@@ -287,7 +287,7 @@ const i18n = {
         whyLabel: "Pourquoi",
         why: "L'inscription au badge et le soutien à la campagne. Les nouvelles de la campagne seulement si vous les activez.",
         whereLabel: "Où c'est stocké",
-        where: "Un serveur dans l'Union européenne (Helsinki, Finlande)",
+        where: "Un serveur au Canada (Montréal, Québec)",
         withdrawLabel: "Retrait",
         withdraw: "À tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou à info@globalprivacyrights.org",
         readFull: "Lire l'avis complet",
@@ -308,13 +308,13 @@ const i18n = {
       notice: {
         title: "Avis du badge ITCoP",
         intro: "Avant votre inscription, voici en quoi consiste cette collecte.",
-        controller: "Responsable du traitement : Global Privacy Rights, organisme fédéral canadien sans but lucratif établi au Québec, Canada, qui détient cette inscription pour la campagne ITCoP jusqu'à la constitution de TCIEG UK. TCIEG UK doit alors devenir responsable du traitement, et vous en serez informé avant ce changement. Sa fiche d'identification du responsable est à globalprivacyrights.org/.well-known/transparency/cir.json.",
-        authority: "Autorité : Global Privacy Rights est établi au Québec, Canada ; la Commission d'accès à l'information du Québec est son autorité. Si vous êtes au Royaume-Uni, dans l'UE ou dans l'EEE, le RGPD du Royaume-Uni ou le RGPD de l'UE s'applique (article 3(2)) et vous pouvez porter plainte auprès de votre autorité de protection des données. Aucun représentant au titre de l'article 27 n'est encore désigné.",
+        controller: "Responsable du traitement : Global Privacy Rights, organisme fédéral canadien sans but lucratif établi en Ontario, Canada, qui détient cette inscription pour la campagne ITCoP jusqu'à la constitution de TCIEG UK. TCIEG UK doit alors devenir responsable du traitement, et vous en serez informé avant ce changement. Sa fiche d'identification du responsable est à globalprivacyrights.org/.well-known/transparency/cir.json.",
+        authority: "Autorité : Global Privacy Rights est établi en Ontario, Canada ; le Commissariat à la protection de la vie privée du Canada est son autorité, en vertu de la LPRPDE lorsqu'elle s'applique. Si vous êtes au Royaume-Uni, dans l'UE ou dans l'EEE, le RGPD du Royaume-Uni ou le RGPD de l'UE s'applique (article 3(2)) et vous pouvez porter plainte auprès de votre autorité de protection des données. Aucun représentant au titre de l'article 27 n'est encore désigné.",
         collected: "Ce qui est recueilli : uniquement l'adresse courriel que vous saisissez.",
         purpose: "Finalité : l'inscription au badge et le soutien à la campagne ITCoP 2028 pour une charte de la transparence numérique.",
         newsletter: "Si vous activez les nouvelles de la campagne : votre courriel sert aussi à vous envoyer les nouvelles de la campagne ITCoP, jusqu'à votre désabonnement.",
         basis: "Base légale : votre consentement, donné en soumettant ce formulaire.",
-        storage: "Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).",
+        storage: "Où c'est stocké : un serveur au Canada (Montréal, Québec). Les inscriptions faites avant le 22 novembre 2026 y ont été transférées depuis un serveur à Helsinki, Finlande.",
         rights: "Vos droits : vous pouvez retirer votre consentement ou demander le retrait de votre inscription à tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.",
         receipt: "Reçu d'avis : un reçu vous est émis à l'inscription.",
       },
@@ -366,7 +366,7 @@ const i18n = {
           collected: "Ce qui est recueilli : nom de l'organisation, pays, site Web de l'organisation, contact vie privée et une URL de point d'accès en ligne le cas échéant.",
           purpose: "Finalité : activer le signal de transparence et l'ajouter à votre badge.",
           validation: "Validation : le statut juridique valide de l'organisation est vérifié auprès d'un registre public lorsque le service est en ligne.",
-          storage: "Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).",
+          storage: "Où c'est stocké : un serveur au Canada (Montréal, Québec). Les inscriptions faites avant le 22 novembre 2026 y ont été transférées depuis un serveur à Helsinki, Finlande.",
           rights: "Vos droits : vous pouvez retirer cette fiche d'organisation ou en demander le retrait à tout moment, aussi facilement que vous l'avez donnée, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.",
         },
         form: {
@@ -401,8 +401,8 @@ const i18n = {
   },
 };
 
-// TODO: wire to the TCIEG receipt service on the Hetzner server (Helsinki, EU); TCIEG is the controller. No live storage until the backend and the notice receipt are live.
-const BADGE_ENDPOINT = "https://tcieg.org/api/badge";
+// The badge receipt service runs on the Montreal server (ca1); Global Privacy Rights is the controller. No live storage until the backend and the notice receipt are live.
+const BADGE_ENDPOINT = "https://ca1.0pn.org/itcop/api/badge"; // Global Privacy Rights, Montreal server (ca1)
 
 const getInitialLanguage = () => {
   const params = new URLSearchParams(window.location.search);
