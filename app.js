@@ -81,7 +81,7 @@ const i18n = {
       },
       summary: {
         whoLabel: "Who",
-        who: "TCIEG, the Transparency and Consent Interoperability Expert Group",
+        who: "Global Privacy Rights, for the ITCoP campaign, until TCIEG UK is incorporated",
         whatLabel: "What is collected",
         what: "Your email address only",
         whyLabel: "Why",
@@ -89,7 +89,7 @@ const i18n = {
         whereLabel: "Where it is stored",
         where: "A server in the European Union (Helsinki, Finland)",
         withdrawLabel: "Withdraw",
-        withdraw: "Any time, as easily as you gave it, with your receipt ID or at info@tcieg.org",
+        withdraw: "Any time, as easily as you gave it, with your receipt ID or at info@globalprivacyrights.org",
         readFull: "Read the full notice",
         published: "Published notice",
         cir: "Controller Identification Record",
@@ -108,20 +108,20 @@ const i18n = {
       notice: {
         title: "ITCoP Badge notice",
         intro: "Before you sign up, here is what this collection involves.",
-        controller: "Controller: TCIEG, the Transparency and Consent Interoperability Expert Group, operated by TCIEG UK (in incorporation in the United Kingdom, not yet registered). Its Controller Identification Record is at tcieg.org/.well-known/transparency/cir.json.",
-        authority: "Authority: UK GDPR and the Data Protection Act 2018; the Information Commissioner's Office (GB). If you are in the EU or the EEA, the EU GDPR also applies.",
+        controller: "Controller: Global Privacy Rights, a Canadian federal not-for-profit corporation based in Québec, Canada, which holds this signup for the ITCoP campaign until TCIEG UK is incorporated. TCIEG UK is then intended to become the controller, and you will be told before that happens. Its Controller Identification Record is at globalprivacyrights.org/.well-known/transparency/cir.json.",
+        authority: "Authority: Global Privacy Rights is established in Québec, Canada; the Commission d'accès à l'information du Québec is its authority. If you are in the UK, the EU or the EEA, the UK GDPR or the EU GDPR applies (Article 3(2)) and you can complain to your data protection authority. An Article 27 representative is not yet appointed.",
         collected: "What is collected: only the email address you enter.",
         purpose: "Purpose: badge signup and support for the ITCoP 2028 campaign for a Digital Transparency Charter.",
-        newsletter: "If you turn on campaign updates: your email is also used to send you TCIEG campaign updates, until you unsubscribe.",
+        newsletter: "If you turn on campaign updates: your email is also used to send you ITCoP campaign updates, until you unsubscribe.",
         basis: "Lawful basis: your consent, given by submitting this form.",
         storage: "Where it is stored: a server in the European Union (Helsinki, Finland).",
-        rights: "Your rights: you can withdraw consent or ask to remove your entry at any time, as easily as you gave it, with your receipt ID or by writing to info@tcieg.org.",
+        rights: "Your rights: you can withdraw consent or ask to remove your entry at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.",
         receipt: "Notice receipt: a receipt is issued to you on signup.",
       },
       form: {
         firstNameLabel: "First name",
         emailLabel: "Email",
-        newsletterLabel: "Follow the campaign, send me TCIEG campaign updates.",
+        newsletterLabel: "Follow the campaign, send me ITCoP campaign updates.",
         registerLabel: "Register your transparency badge to broadcast the transparency signal.",
         registerNote:
           "Be among the first to test the Internet Transparency Signal. Your organisation joins the signalling test waitlist and its entry is queued for the public 0PN Directory. Nothing is published, validated or activated until the 0PN backend is live.",
@@ -141,7 +141,7 @@ const i18n = {
         embedCopied: "Embed snippet copied to your clipboard.",
         embedFailed: "Could not copy automatically. Select and copy the snippet manually.",
         disclaimer:
-          "Keep your receipt ID: it is how you show or withdraw this signup. The receipt holds no personal data. TCIEG keeps your email against a hash of this ID, never the ID itself.",
+          "Keep your receipt ID: it is how you show or withdraw this signup. The receipt holds no personal data. Global Privacy Rights keeps your email against a hash of this ID, never the ID itself.",
       },
       register: {
         pending: "Your directory entry and Level 1 organisation details are queued.",
@@ -150,7 +150,7 @@ const i18n = {
       },
       withdraw: {
         heading: "Withdraw your signup",
-        intro: "Enter your receipt ID. Your email and any organisation details are deleted at once. TCIEG keeps only a hash of the receipt ID and the time of withdrawal, as a record that you withdrew.",
+        intro: "Enter your receipt ID. Your email and any organisation details are deleted at once. Global Privacy Rights keeps only a hash of the receipt ID and the time of withdrawal, as a record that you withdrew.",
         label: "Receipt ID",
         button: "Withdraw",
         done: "Withdrawn. Your personal data has been deleted.",
@@ -162,12 +162,12 @@ const i18n = {
         notice: {
           title: "0PN Notice, Level 1: 0PN Public Registered",
           intro: "Level 1, 0PN Public Registered, is the next rung above Level 0, 0PN Public. It records a full inspectable controller entry for an organisation.",
-          controller: "Controller: TCIEG, operated by TCIEG UK (in incorporation in the United Kingdom, not yet registered). When listings open, your organisation record is passed to the 0PN Registry, operated by Open Consent Group Ltd, which is then the controller of your listing.",
+          controller: "Controller: Global Privacy Rights, for the ITCoP campaign, until TCIEG UK is incorporated. When listings open, your organisation record is passed to the 0PN Registry, operated by Open Consent Group Ltd, which is then the controller of your listing.",
           collected: "What is collected: organisation name, country, organisation website, privacy contact, and an online access point URL if you have one.",
           purpose: "Purpose: to activate the transparency signal and add it to your badge.",
           validation: "Validation: the organisation's valid legal status is checked against a public registry when the backend is live.",
           storage: "Where it is stored: a server in the European Union (Helsinki, Finland).",
-          rights: "Your rights: you can withdraw or ask to remove this organisation record at any time, as easily as you gave it, with your receipt ID or by writing to info@tcieg.org.",
+          rights: "Your rights: you can withdraw or ask to remove this organisation record at any time, as easily as you gave it, with your receipt ID or by writing to info@globalprivacyrights.org.",
         },
         form: {
           orgNameLabel: "Organisation name",
@@ -281,7 +281,7 @@ const i18n = {
       },
       summary: {
         whoLabel: "Qui",
-        who: "TCIEG, le Transparency and Consent Interoperability Expert Group",
+        who: "Global Privacy Rights, pour la campagne ITCoP, jusqu'à la constitution de TCIEG UK",
         whatLabel: "Ce qui est recueilli",
         what: "Votre adresse courriel seulement",
         whyLabel: "Pourquoi",
@@ -289,7 +289,7 @@ const i18n = {
         whereLabel: "Où c'est stocké",
         where: "Un serveur dans l'Union européenne (Helsinki, Finlande)",
         withdrawLabel: "Retrait",
-        withdraw: "À tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou à info@tcieg.org",
+        withdraw: "À tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou à info@globalprivacyrights.org",
         readFull: "Lire l'avis complet",
         published: "Avis publié",
         cir: "Fiche d'identification du responsable",
@@ -308,20 +308,20 @@ const i18n = {
       notice: {
         title: "Avis du badge ITCoP",
         intro: "Avant votre inscription, voici en quoi consiste cette collecte.",
-        controller: "Responsable du traitement : TCIEG, le Transparency and Consent Interoperability Expert Group, exploité par TCIEG UK (en cours de constitution au Royaume-Uni, pas encore immatriculée). Sa fiche d'identification du responsable est à tcieg.org/.well-known/transparency/cir.json.",
-        authority: "Autorité : le RGPD du Royaume-Uni et la Data Protection Act 2018 ; l'Information Commissioner's Office (Royaume-Uni). Si vous êtes dans l'UE ou l'EEE, le RGPD de l'UE s'applique aussi.",
+        controller: "Responsable du traitement : Global Privacy Rights, organisme fédéral canadien sans but lucratif établi au Québec, Canada, qui détient cette inscription pour la campagne ITCoP jusqu'à la constitution de TCIEG UK. TCIEG UK doit alors devenir responsable du traitement, et vous en serez informé avant ce changement. Sa fiche d'identification du responsable est à globalprivacyrights.org/.well-known/transparency/cir.json.",
+        authority: "Autorité : Global Privacy Rights est établi au Québec, Canada ; la Commission d'accès à l'information du Québec est son autorité. Si vous êtes au Royaume-Uni, dans l'UE ou dans l'EEE, le RGPD du Royaume-Uni ou le RGPD de l'UE s'applique (article 3(2)) et vous pouvez porter plainte auprès de votre autorité de protection des données. Aucun représentant au titre de l'article 27 n'est encore désigné.",
         collected: "Ce qui est recueilli : uniquement l'adresse courriel que vous saisissez.",
         purpose: "Finalité : l'inscription au badge et le soutien à la campagne ITCoP 2028 pour une charte de la transparence numérique.",
-        newsletter: "Si vous activez les nouvelles de la campagne : votre courriel sert aussi à vous envoyer les nouvelles de la campagne TCIEG, jusqu'à votre désabonnement.",
+        newsletter: "Si vous activez les nouvelles de la campagne : votre courriel sert aussi à vous envoyer les nouvelles de la campagne ITCoP, jusqu'à votre désabonnement.",
         basis: "Base légale : votre consentement, donné en soumettant ce formulaire.",
         storage: "Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).",
-        rights: "Vos droits : vous pouvez retirer votre consentement ou demander le retrait de votre inscription à tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou en écrivant à info@tcieg.org.",
+        rights: "Vos droits : vous pouvez retirer votre consentement ou demander le retrait de votre inscription à tout moment, aussi facilement que vous l'avez donné, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.",
         receipt: "Reçu d'avis : un reçu vous est émis à l'inscription.",
       },
       form: {
         firstNameLabel: "Prénom",
         emailLabel: "Courriel",
-        newsletterLabel: "Suivez la campagne, envoyez-moi les nouvelles de la campagne TCIEG.",
+        newsletterLabel: "Suivez la campagne, envoyez-moi les nouvelles de la campagne ITCoP.",
         registerLabel: "Inscrivez votre badge de transparence pour diffuser le signal de transparence.",
         registerNote:
           "Soyez parmi les premiers à tester le signal de transparence Internet. Votre organisation rejoint la liste d'attente du test de signalisation et sa fiche est mise en file pour le répertoire public 0PN. Rien n'est publié, validé ni activé avant la mise en ligne du service 0PN.",
@@ -341,7 +341,7 @@ const i18n = {
         embedCopied: "Le code d'intégration a été copié dans votre presse-papiers.",
         embedFailed: "Copie automatique impossible. Sélectionnez et copiez le code manuellement.",
         disclaimer:
-          "Conservez l'identifiant de votre reçu : il vous permet de présenter ou de retirer cette inscription. Le reçu ne contient aucune donnée personnelle. TCIEG conserve votre courriel avec une empreinte de cet identifiant, jamais l'identifiant lui-même.",
+          "Conservez l'identifiant de votre reçu : il vous permet de présenter ou de retirer cette inscription. Le reçu ne contient aucune donnée personnelle. Global Privacy Rights conserve votre courriel avec une empreinte de cet identifiant, jamais l'identifiant lui-même.",
       },
       register: {
         pending: "Votre inscription au répertoire et les détails de l'organisation de niveau 1 sont en file.",
@@ -350,7 +350,7 @@ const i18n = {
       },
       withdraw: {
         heading: "Retirer votre inscription",
-        intro: "Saisissez l'identifiant de votre reçu. Votre courriel et les détails de votre organisation sont supprimés immédiatement. TCIEG ne conserve qu'une empreinte de l'identifiant et l'heure du retrait, comme trace de votre retrait.",
+        intro: "Saisissez l'identifiant de votre reçu. Votre courriel et les détails de votre organisation sont supprimés immédiatement. Global Privacy Rights ne conserve qu'une empreinte de l'identifiant et l'heure du retrait, comme trace de votre retrait.",
         label: "Identifiant du reçu",
         button: "Retirer",
         done: "Retiré. Vos données personnelles ont été supprimées.",
@@ -362,12 +362,12 @@ const i18n = {
         notice: {
           title: "Avis 0PN, niveau 1 : 0PN Public Registered",
           intro: "Le niveau 1, 0PN Public Registered, est l'échelon suivant après le niveau 0, 0PN Public. Il enregistre une fiche de responsable complète et vérifiable pour une organisation.",
-          controller: "Responsable du traitement : TCIEG, exploité par TCIEG UK (en cours de constitution au Royaume-Uni, pas encore immatriculée). À l'ouverture des inscriptions, la fiche de votre organisation est transmise au registre 0PN, exploité par Open Consent Group Ltd, qui devient alors responsable de votre inscription.",
+          controller: "Responsable du traitement : Global Privacy Rights, pour la campagne ITCoP, jusqu'à la constitution de TCIEG UK. À l'ouverture des inscriptions, la fiche de votre organisation est transmise au registre 0PN, exploité par Open Consent Group Ltd, qui devient alors responsable de votre inscription.",
           collected: "Ce qui est recueilli : nom de l'organisation, pays, site Web de l'organisation, contact vie privée et une URL de point d'accès en ligne le cas échéant.",
           purpose: "Finalité : activer le signal de transparence et l'ajouter à votre badge.",
           validation: "Validation : le statut juridique valide de l'organisation est vérifié auprès d'un registre public lorsque le service est en ligne.",
           storage: "Où c'est stocké : un serveur dans l'Union européenne (Helsinki, Finlande).",
-          rights: "Vos droits : vous pouvez retirer cette fiche d'organisation ou en demander le retrait à tout moment, aussi facilement que vous l'avez donnée, avec l'identifiant de votre reçu ou en écrivant à info@tcieg.org.",
+          rights: "Vos droits : vous pouvez retirer cette fiche d'organisation ou en demander le retrait à tout moment, aussi facilement que vous l'avez donnée, avec l'identifiant de votre reçu ou en écrivant à info@globalprivacyrights.org.",
         },
         form: {
           orgNameLabel: "Nom de l'organisation",
